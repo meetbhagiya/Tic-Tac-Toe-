@@ -1,2 +1,13 @@
-# Tic-Tac-Toe-
-Built a Tic-Tac-Toe game using HTML, CSS &amp; JavaScript! 🎮✨  Features include color-coded O &amp; X moves, live turn indicator, scoreboard (O, X &amp; Draws), winning cell highlights, and full reset logic. Great hands-on practice with DOM manipulation and UI design! 💻🚀  #WebDevelopment #JavaScript #HTML #CSS #Frontend #CodingProject
+# Tic-Tac-Toe
+
+An interactive Tic-Tac-Toe web game built with HTML, CSS, and JavaScript.
+
+## Features
+- Color-coded **O** and **X** moves with animations
+- Live turn indicator
+- Scoreboard for Player O, Draws, and Player X
+- Winning cell highlight and draw detection
+- Round reset and score reset buttons
+
+## How to Run
+Open `index.html` in any web browser.
